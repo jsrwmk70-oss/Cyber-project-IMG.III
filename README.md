@@ -74,6 +74,18 @@ Pixel channel:   1 0 1 1 0 1 0 [1]   <- LSB replaced by a message bit
 
 A PSNR above ~40 dB is generally imperceptible; these are far above that.
 
+
+## Additional Features (My Contributions)
+
+To make the project more user-friendly and secure, I plan to extend the basic LSB implementation with:
+
+- **Graphical User Interface:** A simple Tkinter-based interface for hiding and extracting messages.
+- **Image Comparison:** Side-by-side comparison of original and modified images using PSNR and MSE.
+- **Capacity Indicator:** Displays the available storage capacity and percentage of image space used.
+- **Image Validation:** Checks image format, dimensions, and available capacity before encoding.
+- **Password-Based Encryption:** Encrypts the secret message before embedding it into the image.
+- **Operation History:** Maintains a record of previous encoding and decoding operations.
+
 ## Limitations and security notes
 
 - **Lossless output only.** Save as PNG or BMP. JPEG compression (and many
